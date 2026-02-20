@@ -1,0 +1,12 @@
+ input[type="submit"] {
+    background-color: lightcoral;
+ }
+ input[type=value="tell us about your dream job"]{
+   background-color: darkslategray;       
+ } 
+ 
+ body{
+   background-color: khaki;
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+ }
